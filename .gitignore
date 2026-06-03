@@ -1,0 +1,37 @@
+# Environment files
+.env
+.env.*
+!.env.example
+!backend/.env.example
+backend/.env
+
+# Python
+.venv/
+venv/
+backend/venv/
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+
+# Node / Next.js
+node_modules/
+frontend/node_modules/
+.next/
+frontend/.next/
+out/
+dist/
+
+# Local/generated app data
+uploads/
+backend/uploads/
+vector_db/
+*.sqlite
+*.db
+
+# Editors and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
